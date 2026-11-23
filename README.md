@@ -138,6 +138,25 @@ I am a **Backend Software Engineer** specialized in designing and building scala
       </ul>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🌌 <a href="https://github.com/davhernandezgo/webgpu-vector-neural-viz">webgpu-vector-neural-viz</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/WebGPU-Native_WGSL-00FF87?style=flat-square&logo=webgpu&logoColor=black" />
+        <img src="https://img.shields.io/badge/Compute-Workgroups-00F2FE?style=flat-square" />
+        <img src="https://img.shields.io/badge/Index-HNSW_ANN-FF5D01?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>High-Performance 3D Vector Space & Embedding Visualizer powered by <strong>WebGPU Compute Shaders</strong> and <strong>HNSW Indexing</strong>.</p>
+      <ul>
+        <li><strong>Native WGSL Compute Workgroups</strong>: Massively parallel N-body force layout and dimensional reduction simulating 100k+ embeddings at 60 FPS directly on the GPU.</li>
+        <li><strong>Microsecond HNSW Vector Retrieval</strong>: In-memory Hierarchical Navigable Small World skip-graph achieving sub-100 µs approximate nearest neighbor search.</li>
+        <li><strong>Autonomous Semantic Drift Sentinel</strong>: Agentic supervisor detecting concept manifold drift, isolating vector outliers, and explaining query trajectories.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
 </table>
 
 ---
