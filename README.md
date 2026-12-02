@@ -155,6 +155,19 @@ I am a **Backend Software Engineer** specialized in designing and building scala
       </ul>
     </td>
     <td width="50%" valign="top">
+      <h3 align="center">🦀 <a href="https://github.com/davhernandezgo/rust-wasm-reactive-mcp-engine">rust-wasm-reactive-mcp-engine</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Rust-WASM_wasm--bindgen-654FF0?style=flat-square&logo=rust&logoColor=white" />
+        <img src="https://img.shields.io/badge/SolidJS-Fine--Grained_Signals-2C4F7C?style=flat-square&logo=solid&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP-2025--03--26-06B6D4?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>Sandboxed In-Browser <strong>Model Context Protocol (MCP)</strong> Runtime compiled from <strong>Rust to WebAssembly</strong> with <strong>SolidJS</strong> reactivity.</p>
+      <ul>
+        <li><strong>Safe Rust WASM Sandbox</strong>: <code>#![forbid(unsafe_code)]</code> JSON-RPC 2.0 state machine, capability allowlist, SSRF guard, and deterministic token-bucket rate limiter.</li>
+        <li><strong>Zero-eval Agent Tools</strong>: Recursive-descent AST math evaluator, Shannon entropy injection sentinel, JSON Schema validator, and linear-memory KV store.</li>
+        <li><strong>Fine-Grained SolidJS UI</strong>: Zero-VDOM signal batching with bounded <code>TelemetryRingBuffer</code>, 3-state Circuit Breaker, and headless CI parity.</li>
+      </ul>
     </td>
   </tr>
 </table>
