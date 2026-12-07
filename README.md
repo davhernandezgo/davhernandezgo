@@ -170,6 +170,23 @@ I am a **Backend Software Engineer** specialized in designing and building scala
       </ul>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🧠 <a href="https://github.com/davhernandezgo/tanstack-start-multi-agent-crm">tanstack-start-multi-agent-crm</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/TanStack_Start-1.170+-FF4154?style=flat-square&logo=react&logoColor=white" />
+        <img src="https://img.shields.io/badge/TanStack_Router_%26_Query-SSR-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/RPC-Server_Functions_%2B_Zod-3E67B1?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>Full-Stack SSR <strong>Multi-Agent CRM & Type-Safe Agentic Workspace</strong> powered by <strong>TanStack Start</strong>, <strong>TanStack Query SSR</strong>, and <strong>Clean Architecture</strong>.</p>
+      <ul>
+        <li><strong>End-to-End Type-Safe RPC</strong>: Compile-time serializable <code>createServerFn</code> with middleware telemetry, Zod v4 contract validation, and optimistic TanStack Query rollback.</li>
+        <li><strong>4-Agent Collaborative Pipeline</strong>: Sequential <code>SCOUT → QUALIFIER → STRATEGIST → CRITIC</code> execution with BANT scoring, prompt-injection/PII guardrails, and high-value deal gates.</li>
+        <li><strong>Atomic Local Persistence & Resilience</strong>: Mutex-serialized temp-file/rename JSON persistence, 3-state Circuit Breaker, and Token-Bucket rate limiter.</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
