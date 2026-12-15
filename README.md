@@ -171,7 +171,7 @@ I am a **Backend Software Engineer** specialized in designing and building scala
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3 align="center">🧠 <a href="https://github.com/davhernandezgo/tanstack-start-multi-agent-crm">tanstack-start-multi-agent-crm</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/TanStack_Start-1.170+-FF4154?style=flat-square&logo=react&logoColor=white" />
@@ -184,6 +184,21 @@ I am a **Backend Software Engineer** specialized in designing and building scala
         <li><strong>End-to-End Type-Safe RPC</strong>: Compile-time serializable <code>createServerFn</code> with middleware telemetry, Zod v4 contract validation, and optimistic TanStack Query rollback.</li>
         <li><strong>4-Agent Collaborative Pipeline</strong>: Sequential <code>SCOUT → QUALIFIER → STRATEGIST → CRITIC</code> execution with BANT scoring, prompt-injection/PII guardrails, and high-value deal gates.</li>
         <li><strong>Atomic Local Persistence & Resilience</strong>: Mutex-serialized temp-file/rename JSON persistence, 3-state Circuit Breaker, and Token-Bucket rate limiter.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ <a href="https://github.com/davhernandezgo/qwik2-resumable-streaming-copilot">qwik2-resumable-streaming-copilot</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Qwik-2.0.0--rc.6_Resumable-18B6F6?style=flat-square&logo=qwik&logoColor=white" />
+        <img src="https://img.shields.io/badge/WebSockets-Zod_Protocol-AC7EF4?style=flat-square" />
+        <img src="https://img.shields.io/badge/UI-Optimistic_Rollback-22C55E?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>Zero-hydration <strong>Resumable Streaming AI Co-Pilot</strong> built with <strong>Qwik 2</strong>, bidirectional <strong>WebSockets</strong>, and <strong>Clean Architecture</strong>.</p>
+      <ul>
+        <li><strong>O(0) Initial Hydration</strong>: SSR <code>routeLoader$</code> pre-renders serialized <code>q:container</code> state with <code>0.0 KB</code> eager JS; QRL handlers and <code>noSerialize</code> sockets load lazily on interaction.</li>
+        <li><strong>Optimistic UI & Sequence Deduplication</strong>: 0ms command commit with monotonic <code>serverSeq</code> replay recovery and deterministic atomic rollback on failures.</li>
+        <li><strong>Guardrails & Resilience</strong>: Pattern + Shannon entropy <code>H(X)</code> injection defense, Token-Bucket rate limiter, and 3-state Circuit Breaker.</li>
       </ul>
     </td>
   </tr>
