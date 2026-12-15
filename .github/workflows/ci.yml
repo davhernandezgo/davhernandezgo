@@ -1,0 +1,32 @@
+name: Profile README CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-profile:
+    name: Markdown & Featured Projects Integrity Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify README structure and repository links
+        run: |
+          test -s README.md
+          grep -q "qwik2-resumable-streaming-copilot" README.md
+          grep -q "tanstack-start-multi-agent-crm" README.md
+          grep -q "davhernandezgo" README.md
+          echo "Profile README validation passed."
