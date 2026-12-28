@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David_Hernandez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davhernandezgo/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davhernandezgo@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-davhernandezgo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davhernandezgo)
+[![CI](https://github.com/davhernandezgo/davhernandezgo/actions/workflows/ci.yml/badge.svg)](https://github.com/davhernandezgo/davhernandezgo/actions/workflows/ci.yml)
 
 <br/>
 
@@ -64,7 +65,7 @@ I am a **Backend Software Engineer** specialized in designing and building scala
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🍃 <a href="https://github.com/davhernandezgo/spring-boot-clean-architecture-patterns">spring-boot-clean-patterns</a></h3>
+      <h3 align="center">🍃 <a href="https://github.com/davhernandezgo/spring-boot-clean-patterns">spring-boot-clean-patterns</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
         <img src="https://img.shields.io/badge/Spring_Boot-3.3+-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
@@ -94,15 +95,16 @@ I am a **Backend Software Engineer** specialized in designing and building scala
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">⚽ <a href="https://github.com/davhernandezgo/2026-worldcup-montecarlo-engine">worldcup-montecarlo-engine</a></h3>
+      <h3 align="center">⚽ <a href="https://github.com/davhernandezgo/2026-worldcup-montecarlo-engine">2026-worldcup-montecarlo-engine</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Go-1.22+-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/Algorithm-Monte_Carlo-orange?style=flat-square" />
       </p>
-      <p>High-performance probabilistic simulation engine for the 2026 FIFA World Cup.</p>
+      <p>High-performance concurrent Monte Carlo simulation engine for the 2026 FIFA World Cup built with <strong>Go 1.22</strong> and <strong>React 19</strong>.</p>
       <ul>
-        <li>Executes millions of tournament Monte Carlo iterations with statistical modeling.</li>
-        <li>Elo/FIFA ranking weighting, tie-breaking heuristics, and probability distributions.</li>
+        <li>Executes concurrent tournament & match Monte Carlo simulations using <code>math/rand/v2</code> PCG streams and parallel group stages.</li>
+        <li>Multifactorial Elo/Opta/Socio weighting, environmental modifiers (altitude, WBGT, travel), and context-cancellable APIs.</li>
       </ul>
     </td>
   </tr>
@@ -199,6 +201,38 @@ I am a **Backend Software Engineer** specialized in designing and building scala
         <li><strong>O(0) Initial Hydration</strong>: SSR <code>routeLoader$</code> pre-renders serialized <code>q:container</code> state with <code>0.0 KB</code> eager JS; QRL handlers and <code>noSerialize</code> sockets load lazily on interaction.</li>
         <li><strong>Optimistic UI & Sequence Deduplication</strong>: 0ms command commit with monotonic <code>serverSeq</code> replay recovery and deterministic atomic rollback on failures.</li>
         <li><strong>Guardrails & Resilience</strong>: Pattern + Shannon entropy <code>H(X)</code> injection defense, Token-Bucket rate limiter, and 3-state Circuit Breaker.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">⚛️ <a href="https://github.com/davhernandezgo/react19-compiler-rsc-agent-flow">react19-compiler-rsc-agent-flow</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-19.1_Compiler-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Next.js-15.5_RSC-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/xyflow-React_Flow_12-FF0072?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>Autonomous Multi-Agent Workflow Designer powered by <strong>React 19 Compiler</strong>, <strong>Next.js 15 RSC</strong>, <strong>Server Actions</strong>, and <strong>Clean Architecture</strong>.</p>
+      <ul>
+        <li><strong>Zero-Manual-Memoization UI</strong>: Automatic fine-grained memoization via <code>babel-plugin-react-compiler</code> across interactive <code>@xyflow/react</code> agent DAGs.</li>
+        <li><strong>Topological Waves & Critical Path</strong>: Kahn's algorithm execution planner with <code>useOptimistic</code> Server Actions validated by Zod.</li>
+        <li><strong>Guardrails & Resilience</strong>: Shannon entropy injection detection, automatic PII redaction, Token-Bucket rate limiting, and Circuit Breaker.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🌐 <a href="https://github.com/davhernandezgo/davhernandezgo.github.io">davhernandezgo.github.io</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Portfolio-Live_Site-22C55E?style=flat-square" />
+        <img src="https://img.shields.io/badge/i18n-ES_%7C_EN-3178C6?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tests-Node_Test_Runner-2EA44F?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>Interactive Bilingual Engineering Portfolio & Architecture Showcase deployed on <strong>GitHub Pages</strong>.</p>
+      <ul>
+        <li><strong>Zero-Dependency Architecture</strong>: Semantic HTML5, accessible ARIA tabs/panels, responsive CSS design system, and theme persistence.</li>
+        <li><strong>Bilingual i18n Parity</strong>: Automated <code>node:test</code> suite verifying ES/EN translation parity, anchor integrity, and runtime resilience.</li>
+        <li><strong>CI/CD Verified</strong>: Automated accessibility, link integrity, and HTML validation checks on every Pull Request.</li>
       </ul>
     </td>
   </tr>
