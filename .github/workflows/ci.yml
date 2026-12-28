@@ -41,7 +41,8 @@ jobs:
               "tanstack-start-multi-agent-crm",
               "qwik2-resumable-streaming-copilot",
               "react19-compiler-rsc-agent-flow",
-              "davhernandezgo.github.io"
+              "davhernandezgo.github.io",
+              "go-wasm-distributed-consensus-viz"
             ];
             for (const slug of expectedRepos) {
               const url = `https://github.com/davhernandezgo/${slug}`;
