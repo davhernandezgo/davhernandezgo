@@ -236,6 +236,23 @@ I am a **Backend Software Engineer** specialized in designing and building scala
       </ul>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🧭 <a href="https://github.com/davhernandezgo/go-wasm-distributed-consensus-viz">go-wasm-distributed-consensus-viz</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Go-1.23+-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/WebAssembly-GOOS%3Djs-654FF0?style=flat-square&logo=webassembly&logoColor=white" />
+        <img src="https://img.shields.io/badge/Canvas_2D-60_FPS-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" />
+      </p>
+      <p>Spec-faithful <strong>Raft Distributed Consensus Simulator</strong> written in pure <strong>Go</strong> (Clean Architecture), compiled to <strong>WebAssembly</strong>, and rendered at 60 FPS on <strong>HTML5 Canvas</strong> with <strong>Tailwind CSS v4</strong>.</p>
+      <ul>
+        <li><strong>Zero-Dependency Go Raft Engine</strong>: Full §5.1–§5.4 state machine, deterministic <code>SplitMix64</code> PRNG, partitionable tick network fabric, and native Go CLI runner verified with <code>go test -race</code>.</li>
+        <li><strong>Real-Time Formal Safety Invariants</strong>: Live per-tick verification of <em>Election Safety</em>, <em>Log Matching</em>, and <em>State Machine Safety</em> across split-brain partitions, packet drops, and leader crashes.</li>
+        <li><strong>60 FPS Canvas &amp; Multi-Stage Docker</strong>: Fixed-timestep accumulator drawing election countdown arcs, quadratic Bézier RPC packets, and color-coded replicated logs, backed by Vitest (98.29% coverage) and Nginx Wasm serving.</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
